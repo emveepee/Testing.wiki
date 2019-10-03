@@ -8,7 +8,7 @@ NextEnd is a command line tool designed to monitor sports recordings and extend 
 
 The latest version of the NextEnd utility is v1.0.5392.36447
 
-[Download:NextEndSetup.7z](Utility.NextEnd?action=downloadman&upname=NextEndSetup.7z) (58 downloads)
+[Download NextEndSetup.7z](v4downloads/NextEndSetup.7z)
 
 Uncompress the file and run NextEndSetup.exe; it will automatically install to the NextPVR Program Directory.
 
