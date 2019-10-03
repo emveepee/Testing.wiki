@@ -1,3 +1,9 @@
+*   [Forums](http://forums.nextpvr.com/)
+*   [Wiki](/)
+*   [About](http://www.nextpvr.com/#about)
+*   [Donate](http://nextpvr.com/donate.html)
+*   [Contact](http://www.nextpvr.com/#contact)
+
 [About this Wiki](Main.HomePage)
 
 * * *
