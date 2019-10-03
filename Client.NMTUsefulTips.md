@@ -1,84 +1,4 @@
-<div id="outer-wrap">
-
-<div id="wrapper">
-
-<div id="inner-wrap">
-
-<div id="logo">
-
-</div>
-
-<div id="header-links">
-
-<div class="navbar navbar-inverse navbar-fixed-top" role="navigation">
-
-<div class="container">
-
-<div class="navbar-header">
-
-<span class="sr-only">Toggle navigation</span>
-<span class="icon-bar"></span> <span class="icon-bar"></span>
-<span class="icon-bar"></span>
-
-[NextPVR](http://nextpvr.com)
-
-</div>
-
-<div id="navbar" class="collapse navbar-collapse">
-
-  - [Forums](http://forums.nextpvr.com/)
-  - [Wiki](/)
-  - [About](http://www.nextpvr.com/#about)
-  - [Donate](http://nextpvr.com/donate.html)
-  - [Contact](http://www.nextpvr.com/#contact)
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="menu">
-
-</div>
-
-<div id="main">
-
-<div id="container">
-
-<div id="ad_global_below_navbar">
-
-|  |
-|  |
-|  |
-
-</div>
-
-<div id="alt-donate">
-
 # NMT Useful Tips
-
-<div id="alt-donate-float">
-
-Please support ![NextPVR](pub/skins/npvr/images/logo_small_dark.png
-"NextPVR") [![Please support
-NextPVR](pub/skins/npvr/images/donate_small.png
-"Please support NextPVR")](http://www.nextpvr.com/donate/ "Please support NextPVR")
-
-</div>
-
-</div>
-
-<div id="content" class="wiki-page" role="main">
-
-<div id="wikitext">
-
-<div class="toc">
-
-<span id="toc"></span>**On this page...**
-([hide](javascript:toggle\('tocid'\);))
 
   - [How do I start NextPVR quickly?](#toc1)
   - [How do I automatically load NextPVR?](#toc2)
@@ -161,7 +81,7 @@ NextPVR MainMenu.
 The images on the right are what you see if you don't press "enter" the
 images on the left are after pressing "enter"
 
-``` 
+```
  (they look different on the TV screen & have a green hi-light bar & no underlines)
 ```
 
@@ -182,7 +102,7 @@ images at the bottom are for the four option menu (NMT-index-4.zip)
 
 </div>
 
-``` 
+```
  Download:Client./NMT-index-2.zip (269 downloads) Download:Client./NMT-index-4.zip  (219 downloads)
 ```
 
@@ -195,7 +115,7 @@ default)
 
 </div>
 
-``` 
+```
  I have recently discovered that you can have both HD & SD index's in your share at the same time & it
  will use whichever is appropriate for the TV it is trying to load.
  I would recommend that you should just edit both the index scripts in the .zip and leave them in your share .
@@ -275,10 +195,6 @@ three servers there are five of them)
 
 </div>
 
-``` 
- Download:Client./NMT-index-2servers.zip (196 downloads) Download:Client./NMT-index-3servers.zip (205 downloads)
-```
-
 <div class="vspace">
 
 </div>
@@ -311,7 +227,7 @@ initialisation area of npvr.cgi to include these commands
 
 </div>
 
-``` 
+```
  cp /etc/mvpmc/lircd1 /bin
  killall lircd
  lircd1 &
@@ -325,7 +241,7 @@ initialisation area of npvr.cgi to include these commands
 
 <div style="color: blue;">
 
-``` 
+```
  #!/bin/sh
 
  echo "Content-Length: 29";
@@ -346,7 +262,7 @@ initialisation area of npvr.cgi to include these commands
 
 <div style="color: red;">
 
-``` 
+```
     cp /etc/mvpmc/lircd1 /bin
     killall lircd
     lircd1 &
@@ -356,7 +272,7 @@ initialisation area of npvr.cgi to include these commands
 
 <div style="color: blue;">
 
-``` 
+```
     ln -s /lib/librmjpeg.so /lib/libjpeg.so.62
     ln -s /lib/librmzlib.so /lib/libz.so
     ln -s /lib/librmzlib.so /lib/libz.so.1
@@ -371,7 +287,7 @@ initialisation area of npvr.cgi to include these commands
 
 </div>
 
-**NMT Keys**  
+**NMT Keys**
 If you need your NMT remote it will still work however the
 Hauppauge/MCE, remote will work for most NMT functions as well.
 
@@ -381,7 +297,7 @@ Here is some NMT mappings.
 
 </div>
 
-``` 
+```
  Zoom = #
  Time Seek = *
  Angle = Record
@@ -489,9 +405,9 @@ Here is a copy of My N-PVR.html
 <span class="sc3"><span class="re1">\<a</span>
 <span class="re0">href</span>=<span class="st0">"http://localhost.drives:8883/NETWORK\_SHARE/PVR-SERVER:mvpmc/npvr.cgi"</span><span class="re2">\></span></span>NextPVR
 (Main
-Server)<span class="sc3"><span class="re1">\</a<span class="re2">\></span></span></span>  
-<span class="sc3"><span class="re1">\<BR<span class="re2">\></span></span></span>  
-<span class="sc3"><span class="re1">\<BR<span class="re2">\></span></span></span>  
+Server)<span class="sc3"><span class="re1">\</a<span class="re2">\></span></span></span>
+<span class="sc3"><span class="re1">\<BR<span class="re2">\></span></span></span>
+<span class="sc3"><span class="re1">\<BR<span class="re2">\></span></span></span>
 <span class="sc3"><span class="re1">\<a</span>
 <span class="re0">href</span>=<span class="st0">"http://localhost.drives:8883/NETWORK\_SHARE/PVR-SERVER:mvpmc/npvr1.cgi"</span><span class="re2">\></span></span>NextPVR
 (Second
@@ -519,7 +435,7 @@ loads "startmeup1" instead of "startmeup"
 
 </div>
 
-``` 
+```
  sh -c /etc/mvpmc/startmeup1 2>/dev/null >/dev/null &
 ```
 
@@ -531,7 +447,7 @@ need to edit it to yours)
 
 </div>
 
-``` 
+```
  /etc/mvpmc/mvpmcx2 --emulate 192.168.0.150 &
 ```
 
@@ -545,110 +461,5 @@ autostart a server & copied the MAC address section in config.xml from
 my main server & pasted it into config.xml on my second server so
 NextPVR displayed correctly on my TV.
 
-</div>
-
-<span style="font-size:69%">*Page last modified on October 17, 2015, at
-10:31 PM*</span>
-
-</div>
-
-</div>
-
-<div id="side">
-
-[About this Wiki](Main.HomePage)
-
------
-
-[Quick Start](QuickStart.QuickStart)
-
-[Using NextPVR](Manual.Manual)
-
-[Configuration](Configuration.Configuration)
-
-[FAQ](FAQ.FAQ)
-
-[Walkthroughs](Walkthrough.Walkthrough)
-
-[Plugins](Plugin.Plugin)
-
-[Skins](Skin.Skin)
-
-[Utilities](Utility.Utility)
-
-[Media](Media.Media)
-
-[Community](Community.Community)
-
-[Hardware](Hardware.Hardware)
-
-[Clients/Extenders](Client.Client)
-
-  - [NMT](Client.NMT)
-  - [MVP](Client.MVP)
-  - [PC](Client.PC)
-  - [Linux-PC](Client.Linux-PC)
-  - [Web](Client.Web)
-  - [Touch Web Service](Client.TouchWebService)
-  - [XBMC](Client.XBMC)
-
-<div class="vspace">
-
-</div>
-
------
-
-[Glossary](Glossary.Glossary)
-
------
-
-[Wiki Login](Client.NMTUsefulTips?action=login)
-
-[Page History](Client.NMTUsefulTips?action=diff)  
-[Site History](Site.AllRecentChanges)
-
-<div class="vspace">
-
-</div>
-
------
-
-<div class="vspace">
-
-</div>
-
-<div>
-
-[![Donate](http://www.gbpvr.com/donate.png
-"Donate")](http://www.nextpvr.com/donate/)
-
-</div>
-
-<span style="font-size:83%">*Help pay the bills, and keep the project
-alive\!*</span>
-
-<span style="font-size:69%">Support NextPVR by viewing this ad</span>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="clear">
-
-</div>
-
-</div>
-
-<div class="container">
-
------
 
 [Back to top](#)
-
-© 2015 NextPVR Technologies
-
-</div>
-
-</div>
