@@ -320,7 +320,9 @@ NextPVR includes a range of [default plugins](Manual.Manual), a number of users 
 
 <tr>
 
-<td align="left">![](v4images/SearchLite_Thumb.jpg)</td>
+<td align="left">
+![](v4images/SearchLite_Thumb.jpg)
+</td>
 
 <td> </td>
 
