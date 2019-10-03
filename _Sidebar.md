@@ -9,7 +9,7 @@
 * * *
 Version 4
 
-[Quick Start](QuickStart)
+[Quick Start](QuickStart.Quickstart)
 
 [Using NextPVR](Manual)
 
@@ -19,17 +19,17 @@ Version 4
 
 [Walkthroughs](Walkthrough)
 
-[Plugins](Plugin)
+[Plugins](Plugin.Plugin)
 
 [Skins](Skin)
 
-[Utilities](Utility)
+[Utilities](Utility.Utility)
 
 [Media](Media)
 
 [Community](Community)
 
-[Hardware](Hardware)
+[Hardware](Hardware.Hardward)
 
 [Clients/Extenders](Client)
 
