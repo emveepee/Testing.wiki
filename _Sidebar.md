@@ -29,7 +29,7 @@ Version 4
 
 [Community](Community)
 
-[Hardware](Hardware.Hardward)
+[Hardware](Hardware.Hardware)
 
 [Clients/Extenders](Client)
 
