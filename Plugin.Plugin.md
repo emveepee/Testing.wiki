@@ -36,7 +36,7 @@ NextPVR includes a range of [default plugins](Manual.Manual), a number of users 
 
 <td align="left">
 
-![](v4images/AudioRefresh_thumb.jpg)
+![](v4images/AutoRefresh_thumb.jpg)
 
 </td>
 
