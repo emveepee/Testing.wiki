@@ -14,11 +14,7 @@
 
 <div id="navbar" class="collapse navbar-collapse">
 
-*   [Forums](http://forums.nextpvr.com/)
-*   [Wiki](/)
-*   [About](http://www.nextpvr.com/#about)
-*   [Donate](http://nextpvr.com/donate.html)
-*   [Contact](http://www.nextpvr.com/#contact)
+
 
 </div>
 
