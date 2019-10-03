@@ -55,7 +55,9 @@
 </div>
 
 <div id="alt-donate">
+
 ![](http://www.nextpvr.com/screens/guide-1-small.jpg)
+
 # Plugin
 
 <div id="alt-donate-float">Please support ![NextPVR](pub/skins/npvr/images/logo_small_dark.png "NextPVR") [![Please support NextPVR](pub/skins/npvr/images/donate_small.png "Please support NextPVR")](http://www.nextpvr.com/donate/ "Please support NextPVR")</div>
@@ -96,7 +98,9 @@ NextPVR includes a range of [default plugins](Manual.Manual), a number of users 
 
 <tr>
 
-<td align="left">(http://www.nextpvr.com/screens/guide-1-small.jpg) </td>
+<td align="left">
+![](http://www.nextpvr.com/screens/guide-1-small.jpg) 
+</td>
 
 <td> </td>
 
@@ -150,7 +154,9 @@ NextPVR includes a range of [default plugins](Manual.Manual), a number of users 
 
 <tr>
 
-<td align="left">![](Plugin.Plugin?action=download&upname=Movies_Thumb.jpg)</td>
+<td align="left">
+![](Plugin.Plugin?action=download&upname=Movies_Thumb.jpg)
+</td>
 
 <td> </td>
 
