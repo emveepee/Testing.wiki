@@ -1,79 +1,5 @@
-<div id="outer-wrap">
-
-<div id="wrapper">
-
-<div id="inner-wrap">
-
-<div id="logo">
-
-</div>
-
-<div id="header-links">
-
-<div class="navbar navbar-inverse navbar-fixed-top" role="navigation">
-
-<div class="container">
-
-<div class="navbar-header">
-
-<span class="sr-only">Toggle navigation</span>
-<span class="icon-bar"></span> <span class="icon-bar"></span>
-<span class="icon-bar"></span>
-
-[NextPVR](http://nextpvr.com)
-
-</div>
-
-<div id="navbar" class="collapse navbar-collapse">
-
-  - [Forums](http://forums.nextpvr.com/)
-  - [Wiki](/)
-  - [About](http://www.nextpvr.com/#about)
-  - [Donate](http://nextpvr.com/donate.html)
-  - [Contact](http://www.nextpvr.com/#contact)
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="menu">
-
-</div>
-
-<div id="main">
-
-<div id="container">
-
-<div id="ad_global_below_navbar">
-
-|  |
-|  |
-|  |
-
-</div>
-
-<div id="alt-donate">
-
 # Comskip
 
-<div id="alt-donate-float">
-
-Please support ![NextPVR](pub/skins/npvr/images/logo_small_dark.png
-"NextPVR") [![Please support
-NextPVR](pub/skins/npvr/images/donate_small.png
-"Please support NextPVR")](http://www.nextpvr.com/donate/ "Please support NextPVR")
-
-</div>
-
-</div>
-
-<div id="content" class="wiki-page" role="main">
-
-<div id="wikitext">
 
 Comskip is a third party commercial detection engine. The files it
 creates can be used to easily skip commercials (adverts) watching
@@ -82,11 +8,6 @@ watching recordings.
 <div class="vspace">
 
 </div>
-
-<div class="toc">
-
-<span id="toc"></span>**On this page...**
-([hide](javascript:toggle\('tocid'\);))
 
   - [History and Support](#toc1)
   - [Download](#toc2)
@@ -141,14 +62,7 @@ recent version) .
 
 ## <span id="toc3"></span> Installation
 
-Extract these files from the zip into a directory of your choice. Some
-users install in "C:\\comskip\\" (recommended), etc., but others have
-suggested installing in the \\Scripts directory under the [Default Data
-Directory](QuickStart.InstalledParts#datadirectory).
-
-<div class="vspace">
-
-</div>
+Extract these files from the zip into a directory of your choice. Some users install in "C:\\comskip\\" (recommended), etc., but others have suggested installing in the \\Scripts directory under the [Default Data Directory](QuickStart.InstalledParts#datadirectory).
 
   - comskip.exe
   - comskip.ini
@@ -204,34 +118,15 @@ Change these settings in the .ini file:
 
 <div class="ini">
 
-<span class="re1">output\_edl</span><span class="sy0">=</span><span class="re2">1 
-  </span><span class="co0">;NextPVR uses the edl file.</span>  
+<span class="re1">output\_edl</span><span class="sy0">=</span><span class="re2">3 </span>
+<span class="co0">;NextPVR uses the edl file.</span>
 <span class="re1">live\_tv</span><span class="sy0">=</span><span class="re2">1
-      </span><span class="co0">;needed for live TV and parallel
-processing</span>
-
-</div>
-
-</div>
-
-<div class="sourceblocklink">
-
-</div>
-
-</div>
-
-<div class="vspace">
-
-</div>
+/span><span class="co0">;needed for live TV and parallel processing</span>
 
   - You may also want to set which methods that should be used.
   - There are plenty of comments in the ComSkip.ini file.
 
-For a complete list of ini settings please visit
-<http://www.kaashoek.com/comskip/viewtopic.php?f=2&t=474> The tuning in
-the default .ini may work well for you, but tuning infomation is also
-available in the Tuning.htm file included in the .zip, and at the
-[Comskip Support Forum](http://www.kaashoek.com/comskip).
+For a complete list of ini settings please visit <http://www.kaashoek.com/comskip/viewtopic.php?f=2&t=474> The tuning in the default .ini may work well for you, but tuning infomation is also available in the Tuning.htm file included in the .zip, and at the [Comskip Support Forum](http://www.kaashoek.com/comskip).
 
 <div class="vspace">
 
@@ -239,19 +134,12 @@ available in the Tuning.htm file included in the .zip, and at the
 
 ## <span id="toc7"></span> Usage
 
-NextPVR defaults to Auto Skipping. To disable the Auto Skipping of
-commercials on a one time only basis hit 999. To disable Auto Skipping
-altogether, set \<AutoSkip\>false\</AutoSkip\> in NextPVR's Config.xml
-file. To skip manually, just press the play button (ctrl p) during a
-commercial. It will move you to the next break. The OSD will show you a
+NextPVR defaults to Auto Skipping. To disable the Auto Skipping of commercials on a one time only basis hit 999. To disable Auto Skipping altogether, set \<AutoSkip\>false\</AutoSkip\> in NextPVR's Config.xml file. To skip manually, just press the play button (ctrl p) during a commercial. It will move you to the next break. The OSD will show you a
 green time line with dark sections where there is a commercial marked.
 
-To run Comskip create a **ParallelProcessing.bat** file in "[Default
-Data Directory](QuickStart.InstalledParts#datadirectory)\\Scripts".
+To run Comskip create a **ParallelProcessing.bat** file in "[Default Data Directory](QuickStart.InstalledParts#datadirectory)\\Scripts".
 
-This file, when found, is automatically run by NextPVR when it begins a
-recording. NextPVR wil pass \<filename\> \<channelnumber\> \<oid\> as
-input parameters to the .bat file when it is run.
+This file, when found, is automatically run by NextPVR when it begins a recording. NextPVR wil pass \<filename\> <channelnumber\> \<oid\> as input parameters to the .bat file when it is run.
 
 A very simple ParallelProcessing.bat file:
 
@@ -261,8 +149,8 @@ A very simple ParallelProcessing.bat file:
 
 <div class="ini">
 
-@echo off  
-cd /d <span class="st0">"C:\\comskip"</span>  
+@echo off
+cd /d <span class="st0">"C:\\comskip"</span>
 comskip %1
 
 </div>
@@ -275,145 +163,16 @@ comskip %1
 
 </div>
 
-Using a fully qualified path to change to the comskip subdir is
-necessary for comskip to reliably find it's .ini file. The quotes are
-always a safe measure for strings with spaces or long filenames.
+Using a fully qualified path to change to the comskip subdir is necessary for comskip to reliably find it's .ini file. the quotes are always a safe measure for strings with spaces or long filenames.
 
-Parallel processing can tax your CPU, so a dual-core CPU (minimally) is
-recommended. Running comskip in parallel is preferred, however, some
-h.264 recordings may fail parallel processing.
+Parallel processing can tax your CPU, so a dual-core CPU (minimally) is recommended. Running comskip in parallel is preferred, however, some h.264 recordings may fail parallel processing.
 
-Alternatively you can start Comskip when a recording ends by creating a
-**PostProcessing.bat** file in "[Default Data
-Directory](QuickStart.InstalledParts#datadirectory)\\Scripts". You may
-wish to do this if you transcode your recordings first, if your h.264
-recordings fail to comskip in parallel, or if you lack adequate
-processing power to run in parallel. If you transcode, set the comskip
-.ini settings to support your alternative file format.
+Alternatively you can start Comskip when a recording ends by creating a **PostProcessing.bat** file in "[Default Data Directory](QuickStart.InstalledParts#datadirectory)\\Scripts". You may wish to do this if you transcode your recordings first, if your h.264 recordings fail to comskip in parallel, or if you lack adequate processing power to run in parallel. If you transcode, set the comskip .ini settings to support your alternative file format.
 
-For an example of more complex processing with logging and load sensing,
-see [this forum
+For an example of more complex processing with logging and load sensing, see [this forum
 thread](http://forums.nextpvr.com/showthread.php?47686&p=387833#post387833).
 
 -----
 
 Category:[Utility](Category.Utility)
-
-</div>
-
-<span style="font-size:69%">*Page last modified on February 21, 2017, at
-02:01 PM*</span>
-
-</div>
-
-</div>
-
-<div id="side">
-
-[About this Wiki](Main.HomePage)
-
------
-
-[Quick Start](QuickStart.QuickStart)
-
-[Using NextPVR](Manual.Manual)
-
-[Configuration](Configuration.Configuration)
-
-[FAQ](FAQ.FAQ)
-
-[Walkthroughs](Walkthrough.Walkthrough)
-
-[Plugins](Plugin.Plugin)
-
-[Skins](Skin.Skin)
-
-[Utilities](Utility.Utility)
-
-<div class="fpltemplate">
-
-  - [Comskip](Utility.ComSkip)
-  - [CutChunk](Utility.CutChunk)
-  - [FilterCheck](Utility.FilterCheck)
-  - [GuidePlus](Utility.GuidePlus)
-  - [Hauppauge SoftPVR™](Utility.HauppaugeSoftPVR)
-  - [ImageGrabLite](Utility.ImageGrabLite)
-  - [nDroid](Utility.NDroid)
-  - [nDroid (TE)](Utility.NDroidTE)
-  - [NEWA Auto-Search CLI](Utility.NEWAAuto-SearchCLI)
-  - [NextEnd](Utility.NextEnd)
-  - [UltraXMLTV](Utility.UltraXMLTV)
-  - [VidImport](Utility.VidImport)
-  - [Windows Desktop Gadget](Utility.WindowsDesktopGadget)
-  - [XmltvExtras](Utility.XmltvExtras)
-
-</div>
-
-[Media](Media.Media)
-
-[Community](Community.Community)
-
-[Hardware](Hardware.Hardware)
-
-[Clients/Extenders](Client.Client)
-
-<div class="vspace">
-
-</div>
-
------
-
-[Glossary](Glossary.Glossary)
-
------
-
-[Wiki Login](Utility.ComSkip?action=login)
-
-[Page History](Utility.ComSkip?action=diff)  
-[Site History](Site.AllRecentChanges)
-
-<div class="vspace">
-
-</div>
-
------
-
-<div class="vspace">
-
-</div>
-
-<div>
-
-[![Donate](http://www.gbpvr.com/donate.png
-"Donate")](http://www.nextpvr.com/donate/)
-
-</div>
-
-<span style="font-size:83%">*Help pay the bills, and keep the project
-alive\!*</span>
-
-<span style="font-size:69%">Support NextPVR by viewing this ad</span>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="clear">
-
-</div>
-
-</div>
-
-<div class="container">
-
------
-
 [Back to top](#)
-
-© 2015 NextPVR Technologies
-
-</div>
-
-</div>
