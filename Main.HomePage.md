@@ -94,57 +94,6 @@ If you cannot find the information you need here then head to the friendly commu
 
 </div>
 
-<div id="side">
-
-<form class="wikisearch" action="Main.HomePage" method="get"><input type="hidden" name="n" value="Main.HomePage"><input type="hidden" name="action" value="search"><input type="text" name="q" value="" class="inputbox searchbox" size="15"><input type="submit" class="inputbutton searchbutton" value="Search this wiki"></form>
-
-[About this Wiki](Main.HomePage)
-
-* * *
-
-[Quick Start](QuickStart.QuickStart)
-
-[Using NextPVR](Manual.Manual)
-
-[Configuration](Configuration.Configuration)
-
-[FAQ](FAQ.FAQ)
-
-[Walkthroughs](Walkthrough.Walkthrough)
-
-[Plugins](Plugin.Plugin)
-
-[Skins](Skin.Skin)
-
-[Utilities](Utility.Utility)
-
-[Media](Media.Media)
-
-[Community](Community.Community)
-
-[Hardware](Hardware.Hardware)
-
-[Clients/Extenders](Client.Client)
-
-* * *
-
-[Glossary](Glossary.Glossary)
-
-* * *
-
-[Wiki Login](Main.HomePage?action=login)
-
-[Page History](Main.HomePage?action=diff)  
-[Site History](Site.AllRecentChanges)
-
-* * *
-
-<div>[![Donate](http://www.gbpvr.com/donate.png "Donate")](http://www.nextpvr.com/donate/)</div>
-
-<span style="font-size:83%">_Help pay the bills, and keep the project alive!_</span>
-
-</div>
-
 </div>
 
 </div>
