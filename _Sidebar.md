@@ -9,40 +9,34 @@
 * * *
 Version 4
 
-[Quick Start](QuickStart.QuickStart)
+[Quick Start](QuickStart)
 
-[Using NextPVR](Manual.Manual)
+[Using NextPVR](Manual)
 
-[Configuration](Configuration.Configuration)
+[Configuration](Configuration)
 
-[FAQ](FAQ.FAQ)
+[FAQ](FAQ)
 
-[Walkthroughs](Walkthrough.Walkthrough)
+[Walkthroughs](Walkthrough)
 
-[Plugins](Plugin.Plugin)
+[Plugins](Plugin)
 
-[Skins](Skin.Skin)
+[Skins](Skin)
 
-[Utilities](Utility.Utility)
+[Utilities](Utility)
 
-[Media](Media.Media)
+[Media](Media)
 
-[Community](Community.Community)
+[Community](Community)
 
-[Hardware](Hardware.Hardware)
+[Hardware](Hardware)
 
-[Clients/Extenders](Client.Client)
-
-* * *
-
-[Glossary](Glossary.Glossary)
+[Clients/Extenders](Client)
 
 * * *
 
-[Wiki Login](Main.HomePage?action=login)
+[Glossary](Glossary)
 
-[Page History](Main.HomePage?action=diff)  
-[Site History](Site.AllRecentChanges)
 
 * * *
 
