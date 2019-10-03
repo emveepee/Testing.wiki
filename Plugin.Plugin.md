@@ -96,7 +96,7 @@ NextPVR includes a range of [default plugins](Manual.Manual), a number of users 
 
 <tr>
 
-<td align="left">![](Plugin.Plugin?action=download&upname=AutoRefresh_Thumb.jpg)</td>
+<td align="left">![]![](http://www.nextpvr.com/screens/guide-1-small.jpg) </td>
 
 <td> </td>
 
