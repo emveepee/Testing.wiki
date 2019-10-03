@@ -1,81 +1,5 @@
-<div id="outer-wrap">
-
-<div id="wrapper">
-
-<div id="inner-wrap">
-
-<div id="logo">
-
-</div>
-
-<div id="header-links">
-
-<div class="navbar navbar-inverse navbar-fixed-top" role="navigation">
-
-<div class="container">
-
-<div class="navbar-header">
-
-<span class="sr-only">Toggle navigation</span>
-<span class="icon-bar"></span> <span class="icon-bar"></span>
-<span class="icon-bar"></span>
-
-[NextPVR](http://nextpvr.com)
-
-</div>
-
-<div id="navbar" class="collapse navbar-collapse">
-
-  - [Forums](http://forums.nextpvr.com/)
-  - [Wiki](/)
-  - [About](http://www.nextpvr.com/#about)
-  - [Donate](http://nextpvr.com/donate.html)
-  - [Contact](http://www.nextpvr.com/#contact)
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-<div id="menu">
-
-</div>
-
-<div id="main">
-
-<div id="container">
-
-<div id="ad_global_below_navbar">
-
-|  |
-|  |
-|  |
-
-</div>
-
-<div id="alt-donate">
-
 # Keyboard Reference
 
-<div id="alt-donate-float">
-
-Please support ![NextPVR](pub/skins/npvr/images/logo_small_dark.png
-"NextPVR") [![Please support
-NextPVR](pub/skins/npvr/images/donate_small.png
-"Please support NextPVR")](http://www.nextpvr.com/donate/ "Please support NextPVR")
-
-</div>
-
-</div>
-
-<div id="content" class="wiki-page" role="main">
-
-<div id="wikitext">
-
-<div class="fpltemplate">
 
 ## Common
 
@@ -118,12 +42,12 @@ NextPVR](pub/skins/npvr/images/donate_small.png
 | Change Audio stream                         | Ctrl-G                                          | Green                                   |
 
 <span style="font-size:83%">1. Default forward skip size is defined in
-the "Playback" section of config.xml file.</span>  
+the "Playback" section of config.xml file.</span>
 <span style="font-size:83%">2. Default back skip size is defined in the
-"Playback" section of config.xml file.</span>  
+"Playback" section of config.xml file.</span>
 <span style="font-size:83%">3. The units (minutes/seconds) which the
 video is skipped by is configured in the "Playback" section of
-config.xml file.</span>  
+config.xml file.</span>
 <span style="font-size:83%">4. Auto, Fill, Remove LetterBox,
 PillarBox.</span>
 
@@ -170,9 +94,7 @@ PillarBox.</span>
 | Toggle PIP position                              | Shift-4                                         | $                                       |
 | Toggle PIP size                                  | Shift-5                                         | %                                       |
 
-Note: The [FF/RW behaviour configuration option](Configuration.Misc2)
-has an effect on these which of these operation is performed for these
-the FF/RW/Left/Right keys.
+Note: The [FF/RW behaviour configuration option](Configuration.Misc2) has an effect on these which of these operation is performed for the FF/RW/Left/Right keys.
 
 ## Music
 
@@ -224,20 +146,20 @@ the FF/RW/Left/Right keys.
 | Pause recording                             | Ctrl-Q                                          | PAUSE button                            |
 | Fast-forward recording                      | Ctrl-F                                          | FF button (\>\>)                        |
 | Rewind recording                            | Ctrl-R                                          | REWIND button (\<\<)                    |
-| Skip forward (60 s by default)<sup>1</sup>  | Ctrl-\[Right Arrow\]                            | SKIP button (\>|)                       |
-| Skip back (30 s by default)<sup>2</sup>     | Ctrl-\[Left Arrow\]                             | REPLAY button (|\<)                     |
+| Skip forward (60 s by default)<sup>1</sup>  | Ctrl-\[Right Arrow\]                            | SKIP button (\>\|)                       |
+| Skip back (30 s by default)<sup>2</sup>     | Ctrl-\[Left Arrow\]                             | REPLAY button (\|\<)                     |
 | Skip forward xx minutes/seconds<sup>3</sup> | number of minutes/seconds + Ctrl-\[Left Arrow\] | number of minutes/seconds + SKIP button |
 | Show info bar and timeline                  | Ctrl-B                                          | Info button                             |
 | Show EPG Overlay                            | F1                                              |                                         |
 | Toggle aspect ratio<sup>4</sup>             | F7                                              |                                         |
 
 <span style="font-size:83%">1. Default forward skip size is defined in
-the "Playback" section of config.xml file.</span>  
+the "Playback" section of config.xml file.</span>
 <span style="font-size:83%">2. Default back skip size is defined in the
-"Playback" section of config.xml file.</span>  
+"Playback" section of config.xml file.</span>
 <span style="font-size:83%">3. The units (minutes/seconds) which the
 video is skipped by is configured in the "Playback" section of
-config.xml file.</span>  
+config.xml file.</span>
 <span style="font-size:83%">4. Auto, Fill, Remove LetterBox,
 PillarBox.</span>
 
@@ -268,115 +190,5 @@ PillarBox.</span>
 | Play All                                                              | Ctrl-P (when a directory is highlighted in the list)            | PLAY button (when a directory is highlighted in the list)            |
 | Play All least recently watched (or oldest if none have been watched) | Ctrl-P (when the up one \[..\] item is highlighted in the list) | PLAY button (when the up one \[..\] item is highlighted in the list) |
 
-</div>
-
-</div>
-
-<span style="font-size:69%">*Page last modified on January 16, 2011, at
-02:34 AM*</span>
-
-</div>
-
-</div>
-
-<div id="side">
-
-[About this Wiki](Main.HomePage)
-
------
-
-[Quick Start](QuickStart.QuickStart)
-
-[Using NextPVR](Manual.Manual)
-
-  - [TV Guide](Manual.TVGuide)
-  - [Recordings](Manual.Recordings)
-  - [Search](Manual.Search)
-  - [Live TV](Manual.LiveTV)
-  - [Music](Manual.Music)
-  - [Video](Manual.Video)
-  - [Pictures](Manual.Pictures)
-  - [DVD](Manual.DVD)
-  - [Web Interface](Manual.NEWA)
-  - [Keyboard Reference](KeyboardReference.KeyboardReference)
-
-[Configuration](Configuration.Configuration)
-
-[FAQ](FAQ.FAQ)
-
-[Walkthroughs](Walkthrough.Walkthrough)
-
-[Plugins](Plugin.Plugin)
-
-[Skins](Skin.Skin)
-
-[Utilities](Utility.Utility)
-
-[Media](Media.Media)
-
-[Community](Community.Community)
-
-[Hardware](Hardware.Hardware)
-
-[Clients/Extenders](Client.Client)
-
-<div class="vspace">
-
-</div>
-
------
-
-[Glossary](Glossary.Glossary)
-
------
-
-[Wiki Login](KeyboardReference.KeyboardReference?action=login)
-
-[Page History](KeyboardReference.KeyboardReference?action=diff)  
-[Site History](Site.AllRecentChanges)
-
-<div class="vspace">
-
-</div>
-
------
-
-<div class="vspace">
-
-</div>
-
-<div>
-
-[![Donate](http://www.gbpvr.com/donate.png
-"Donate")](http://www.nextpvr.com/donate/)
-
-</div>
-
-<span style="font-size:83%">*Help pay the bills, and keep the project
-alive\!*</span>
-
-<span style="font-size:69%">Support NextPVR by viewing this ad</span>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="clear">
-
-</div>
-
-</div>
-
-<div class="container">
-
------
 
 [Back to top](#)
-
-© 2015 NextPVR Technologies
-
-</div>
-
-</div>
