@@ -330,7 +330,7 @@ NextPVR includes a range of [default plugins](Manual.Manual), a number of users 
 
 <td align="left">
 
-![SearchLite](Plugin.SearchLite) - A search plugin which uses the NEWA search engine to search and also queries TVDb.com and TMDB.org to get television and movie program information and artwork.</td>
+[SearchLite](Plugin.SearchLite) - A search plugin which uses the NEWA search engine to search and also queries TVDb.com and TMDB.org to get television and movie program information and artwork.</td>
 
 </tr>
 
