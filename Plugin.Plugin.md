@@ -78,7 +78,7 @@ NextPVR includes a range of [default plugins](Manual.Manual), a number of users 
 
 <tr>
 
-<td align="left">![](Plugin.Plugin?action=download&upname=AudioAdjust_Thumb.jpg)</td>
+<td align="left">(Plugin.Plugin?action=download&upname=AudioAdjust_Thumb.jpg)</td>
 
 <td> </td>
 
