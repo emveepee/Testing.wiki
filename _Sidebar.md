@@ -9,9 +9,9 @@
 * * *
 Version 4
 
-[Quick Start](QuickStart.QuickStart)
+  [Quick Start](QuickStart.QuickStart)
 
-[Using NextPVR](Manual.Manual)
+    [Using NextPVR](Manual.Manual)
 
 [Configuration](Configuration.Configuration)
 
