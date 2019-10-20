@@ -11,7 +11,7 @@ television and movie program information and artwork.
 
 The latest version of the SearchLite plugin is v1.4.6
 
-![Download:SearchLiteSetup.7z](SearchLiteSetup.7z)
+[Download:SearchLiteSetup.7z](SearchLiteSetup.7z)
 
 
 Uncompress the file and run SearchLiteSetup.exe and it will
@@ -157,7 +157,7 @@ You cannot schedule and cancel recordings without doing a second search.
 ## Author(s)
 
 Developed by
-[mvallevand](http://forums.gbpvr.com/member.php?8683-mvallevand)
+[mvallevand](https://forums.nextpvr.com/member.php?action=profile&uid=5939)
 
 
 ## History
