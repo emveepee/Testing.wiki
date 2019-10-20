@@ -1,6 +1,6 @@
 # Search Lite
 
-![](Plugin.SearchLite?action=download&upname=SearchLite.jpg)
+![](http://www.nextpvr.com/nwiki/pmwiki.php?n=Plugin.SearchLite?action=download&upname=SearchLite.jpg)
 
 SearchLite is a search plugin for NextPVR. It uses the NEWA search
 engine to search and also queries TVDb.com and TMDB.org to get
@@ -11,8 +11,8 @@ television and movie program information and artwork.
 
 The latest version of the SearchLite plugin is v1.4.6
 
-[Download:SearchLiteSetup.7z](Plugin.SearchLite?action=downloadman&upname=SearchLiteSetup.7z)
-(2676 downloads)
+![Download:SearchLiteSetup.7z](SearchLiteSetup.7z)
+
 
 Uncompress the file and run SearchLiteSetup.exe and it will
 automatically install to the appropriate NPVR folders.
@@ -67,14 +67,14 @@ storing show metadata to Media\\Shows You can optionally download a
 "cover" for these shows to Media\\Shows.
 
 
-![](Plugin.SearchLite?action=download&upname=SearchLite3.jpg)
+![](http://www.nextpvr.com/nwiki/pmwiki.php?n=Plugin.SearchLite?action=download&upname=SearchLite3.jpg)
 
 
 If you have whurlston's [YouTube plugin](Plugin.YouTube) installed you
 can also view available movie trailers
 
 
-![](Plugin.SearchLite?action=download&upname=SearchLite4.jpg)
+![](http://www.nextpvr.com/nwiki/pmwiki.php?n=Plugin.SearchLite?action=download&upname=SearchLite4.jpg)
 
 
 If you have Exact mode search on, when the search isn't found in your
