@@ -11,7 +11,7 @@ television and movie program information and artwork.
 
 The latest version of the SearchLite plugin is v1.4.6
 
-[Download:SearchLiteSetup.7z](SearchLiteSetup.7z)
+[Download:SearchLiteSetup.7z](v4downloads/SearchLiteSetup.7z)
 
 
 Uncompress the file and run SearchLiteSetup.exe and it will
