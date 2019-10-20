@@ -172,7 +172,7 @@ Developed by
 
 Past Versions
 
-[Download:SearchLiteSetup-v1.7z](Plugin.SearchLite?action=downloadman&upname=SearchLiteSetup-v1.7z)
+[Download:SearchLiteSetup-v1.7z]()
 (109 downloads)
 
 ```
