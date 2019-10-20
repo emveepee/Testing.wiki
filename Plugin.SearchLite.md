@@ -136,7 +136,7 @@ key.
 ## Support
 
 This plugin is discussed in the [Plugin & Skin support forum](https://forums.nextpvr.com/forumdisplay.php?fid=12)
-You may also want support check support for NEWA [Enhanced Web Admin(EWA)](https://forums.nextpvr.com/forumdisplay.php?fid=54[EWAWiki](http://www.nextpvr.com/nwiki/pmwiki.php/EnhancedWebAdmin/EnhancedWebAdmin)
+You may also want support check support for NEWA [Enhanced Web Admin(EWA)](https://forums.nextpvr.com/forumdisplay.php?fid=54)[EWAWiki](http://www.nextpvr.com/nwiki/pmwiki.php/EnhancedWebAdmin/EnhancedWebAdmin)
 
 
 ## Source Code
