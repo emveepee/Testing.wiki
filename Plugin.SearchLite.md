@@ -135,8 +135,8 @@ key.
 
 ## Support
 
-This plugin is discussed in the [Plugin & Skin support forum](http://forums.gbpvr.com//forumdisplay.php?17-Plugin-amp-Skin-support)
-You may also want support check support for NEWA [Enhanced Web Admin(EWA)](http://forums.gbpvr.com//forumdisplay.php?21-Enhanced-Web-Admin-EWA)[EWAWiki](http://gbpvr.com/pmwiki/pmwiki.php/EnhancedWebAdmin/EnhancedWebAdmin)
+This plugin is discussed in the [Plugin & Skin support forum](https://forums.nextpvr.com/forumdisplay.php?fid=12)
+You may also want support check support for NEWA [Enhanced Web Admin(EWA)](https://forums.nextpvr.com/forumdisplay.php?fid=54[EWAWiki](http://www.nextpvr.com/nwiki/pmwiki.php/EnhancedWebAdmin/EnhancedWebAdmin)
 
 
 ## Source Code
