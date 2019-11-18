@@ -4,40 +4,33 @@ CutChunk can create a snippet of video by copying a chunk from a much larger vid
 
 It main use it to allow NextPVR users to make samples of video available when requested by forum members who are trying to fix a problem with video playback etc.
 
-*   [Download](#toc1)
-*   [Usage](#toc2)
-    *   [Source](#toc3)
-    *   [Output](#toc4)
-    *   [Size MB](#toc5)
-    *   [from end of file](#toc6)
+*   [Download](#download)
+*   [Usage](#usage)
+    *   [Source](#Source)
+    *   [Output](#Output
+    *   [Size MB](#size-mb)
+    *   [from end of file](#from-end-of-file)
 
-## <a name="toc1" id="toc1"></a>Download
+## Download
 
 [Download:CutChunk.zip](Utility.CutChunk?action=downloadman&upname=CutChunk.zip) and extract CutChunk.exe to a temporary folder.
 
-## <a name="toc2" id="toc2"></a>Usage
+## Usage
 
 Browse for a file to cut, set the cut options, then click 'Do Cut'.
 
-### <a name="toc3" id="toc3"></a>Source
+### Source
 
 Set the video file to be cut. Note that the snippit is only a copy, the source file is not modified in any way.
 
-### <a name="toc4" id="toc4"></a>Output
+### Output
 
 If required, set the location and name of the created video snippit.
 
-### <a name="toc5" id="toc5"></a>Size MB
+### Size MB
 
 Set the target size of the output file
 
-### <a name="toc6" id="toc6"></a>from end of file
+### from end of file
 
 Set if the snippit will be taken from the start or the end of the source file.
-
-* * *
-
-Category:[Utility](Category.Utility)
-
-
-[Back to top](#)
