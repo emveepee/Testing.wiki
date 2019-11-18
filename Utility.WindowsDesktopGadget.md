@@ -1,8 +1,7 @@
 # Windows Desktop Gadget
 
 
-![](Utility.WindowsDesktopGadget?action=download&upname=DesktopGadget1.jpg)
-
+![](v5images/DesktopGadget1.png#center)
 
 This is a Windows Desktop/Sidebar gadget that shows a few scheduled
 recordings in the gadget and the full schedule in the flyout. It also
@@ -25,7 +24,7 @@ gadget related, it is the same as installing any program from an unknown source 
     be running on the target PC (right click entry in Gadget Gallery and
     choose 'Uninstall').
   - Open a browser on the target PC where you want to install the gadget
-  - Download the NextPVR Desktop Gadget (need new downloadd linke)
+  - Download the NextPVR Desktop Gadget (need new download linke)
   - Either open the file directly from the browser or double-click the
     downloaded '.gadget' file to install and add to the desktop.
   - Right-click the gadget and choose 'Options'.
@@ -37,8 +36,13 @@ gadget related, it is the same as installing any program from an unknown source 
 
   - Click on the recording schedule area to show a flyout with the full
     recording schedule.
+
+![](v5images/DesktopGadget2.png)
+
   - Click on the free disk space area to show a flyout with the system
     status.
+
+![](v5images/DesktopGadget3.png)
 
 ## Support
 
@@ -75,7 +79,8 @@ replace the text that is in the 'HTML string' text box in the Options.
 
 ## Author(s)
 
-Developed by [cncb](Utility.Cncb?action=edit).
-             []
+Developed by [cncb](https://forums.nextpvr.com/member.php?action=profile&uid=13622)
+updated for v5 [mvallevand](https://forums.nextpvr.com/member.php?action=profile&uid=5939).
 
-Category:[Utility](Category.Utility)
+
+Category: [Utility](Category.Utility)
