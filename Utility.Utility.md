@@ -11,4 +11,4 @@ There are a number of useful NextPVR related software which are not part of the 
 *   [GuidePlus](Utility.GuidePlus)
 *   [NextEnd](Utility.NextEnd)
 *   [VidImport](Utility.VidImport)
-*   [Windows Desktop Gadget](WindowsDesktopGadget.md)
+*   [Windows Desktop Gadget](WindowsDesktopGadget)
