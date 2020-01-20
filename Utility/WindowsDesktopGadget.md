@@ -69,7 +69,7 @@ replace the text that is in the 'HTML string' text box in the Options.
 + "<img style='position:relative;top:3px' height='15px' src='" + rec.ChannelLogo + "' />&nbsp;"
 + rec.Title + "</div>"
 + (rec.Subtitle != "" ? "<div class='RecordingSub'>" + rec.Subtitle + "</div>" : "" )
-+ "<div class='RecordingSub'>" + (isRecordingNow ? "-" + rec.Stop.format(gTimeFormat) : (date != today ? date : rec.Start.format(gTimeFormat))) + " " + rec.ChannelName + " (" + rec.ChannelNumber + ")</div>"
++ "<div class='RecordingSub'>" + (isRecordingNow ? "-" + rec.Stop.format(gTimeFormat) : (date != today ? date : rec.Start.format(gTimeFormat))) + " " + rec.ChannelName + "</div>"
 ```
 
 
