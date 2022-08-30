@@ -17,16 +17,15 @@ NextPVR is available for many operating systems (Windows, Linux, MacOS and Docke
 
 ## Installation from Debian based systems (Ubuntu, Debian, Mint, MX, Raspbery OS, Armbian)
 
-The easiest way to install NextPVR is using the .deb file (thanks Martin for creating it!). Find more information about installing from the .deb file and updating to a new release [here](nextpvr-helper).
+The easiest way to install NextPVR is using the .deb file (thanks Martin for creating it!). Find more information about installing from the .deb file and updating to a new release [Install with .deb file](nextpvr-helper).
 
-## Manual Installation (Arch, Fedora)
+## Manual Installation
 
-If running a platform that does not support .deb files, like Arch or Fedora or to manually install on linux follow this [link](Linux.manual.install).
+If running a platform that does not support .deb files, like Arch or Fedora or to manually install on linux follow this [Manual install](Linux.manual.install).
 
 ## Installing on LibreElec or CoreElec
 
-Under construction
-
+The NextPVR Server can be installed to run natively in LibreElec or CoreElec following these instructions [LibreElec](LibreElec).
 ## Installing on Docker
 
 As most Linux system allow installing Docker you can also install the Docker image.

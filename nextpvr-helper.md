@@ -11,7 +11,7 @@ The Installer is in the form of a Linux .deb file (nextpvr-helper.deb, referred 
 
 **IMPORTANT:** This Installer is *ONLY intended to be used with Debian based Linux O/S variants*. For any other Linux installations please follow the standard Linux installation instructions [here](https://github.com/sub3/NextPVR/wiki/Install-Linux)
 
-The current version of nextpvr-helper is 1.5
+The current version of nextpvr-helper is 2.1
 
 ## Prerequisites
 
@@ -46,23 +46,6 @@ Upgrade to a newer version of the Installer:    \
 
 Upgrade to a newer version of the NextPVR application:
 `sudo dpkg -i nextpvr-helper.deb`
-
-***Installing on Ubuntu 22.04**
-
-Ubunutu 22.04 does not support OpenSSL 1.1 required by .netcore 3.1 in NextPVR v5.  NextPVR v6 will support .netcore 60 but for now you can use the following method to install OpenSSL 1.1 before installing NextPVR.  Note this method is not supported by Ubuntu
-
-```
-echo "deb http://security.ubuntu.com/ubuntu impish-security main" | sudo tee /etc/apt/sources.list.d/impish-security.list
-sudo apt update
-
-```
-
-After installation you can remove the old repository
-
-```
-sudo rm /etc/apt/sources.list.d/impish-security.list
-sudo apt update
-```
 
 ## To Uninstall nextpvr-helper
 
@@ -171,8 +154,8 @@ Please note however **THERE IS ABSOLUTELY NO SUPPORT AVAILABLE** if you go down 
 
 #### Page Status
 Authors: Martin Vallevand, Chris Metcalfe   \
-Publication Date: xx xxx xxxx
 
 #### Change History
 
-v1.5 Released xx xxx xxxx
+v2.1 2022-09-04
+v1.5 2022-03-22
