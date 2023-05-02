@@ -84,7 +84,7 @@ UI client does not support Live TV navigation, brief pauses on Roku
 
 | Action                                           | Keyboard | Remote Control |Roku|Android|
 | ------------------------------------------------ | -------- | -------------- |-|-|
-| Play selected recording                          | Ctrl-P   | :play_or_pause_button:    ||
+| Play selected recording\*                          | Ctrl-P   | :play_or_pause_button:    ||
 | Toggle sort mode                                 | Ctrl-S   | :stop_button:               |Long :play_or_pause_button:|
 | Jump to 0-90 percent of the way through the list | :zero:-:nine:      | :zero:-:nine:           ||
 | Toggle red recording flag                        | Alt-R    | Red button     |Long :ok: :arrow_down_small: :ok:|Long :two:|
@@ -92,11 +92,13 @@ UI client does not support Live TV navigation, brief pauses on Roku
 | Toggle yellow recording flag                     | Alt-Y    | Yellow button  |Long :ok: :arrow_down_small: :arrow_forward::arrow_forward: :ok:|Long :eight:|
 | Toggle blue recording flag                       | Alt-B    | Blue button    |Long :ok: :arrow_down_small: :arrow_backward: :ok:|Long :zero:|
 
+Note: Play on a series will resume the series, play on a recording will resume the recording.
+
 ### While playing a recording
 
 | Action                                      | Keyboard                                        | Remote Control                          |Roku|Android|
 | ------------------------------------------- | ----------------------------------------------- | --------------------------------------- |-|-|
-| Play recording         | Space, Ctrl-P                                          | :play_or_pause_button:                             |
+| Play recording        | Space, Ctrl-P                                          | :play_or_pause_button:                             |
 | Pause recording                             | Space, Ctrl-Q                                          | :pause_button:             |:play_or_pause_button:|:play_or_pause_button:|
 | Stop recording and return to menu           | S, Ctrl-S                                          | :stop_button:                  |:back:||
 | Fast-forward recording                      | F, Ctrl-F                                          | :fast_forward:                 |Long :arrow_forward: ts files only|N/A|
@@ -109,6 +111,7 @@ UI client does not support Live TV navigation, brief pauses on Roku
 | Show Info bar and timeline                  | Ctrl-B                                          | Info/Menu button                  |:ok:|:ok: or :information_source: or  &#2630;
 | Show EPG Overlay                            | F1                                              |                                   |N/A|Long :one:|
 | Toggle aspect ratio<sup>4</sup>             | F7                                              |                                   |N/A|N/A
+
 
 Note: The [FF/RW behaviour configuration option](Configuration.Misc2) has an effect on these which of these operation is performed for the FF/RW/Left/Right keys.
 
