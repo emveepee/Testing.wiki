@@ -1,6 +1,6 @@
 ### Yet Another UI Client Special Keys
 
-In addition to the standard [NextPVR keys](KeyboardReference.md#) these are some additional enhanced commands
+In addition to the standard [NextPVR keys](KeyboardReference) these are some additional enhanced commands
 
 |Function |Keyboard|
 |-|-|
