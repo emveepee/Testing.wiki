@@ -7,7 +7,7 @@
 |-|-|-|-|-|
 | Menu navigation | :arrow_up:, :arrow_down: :arrow_left:, :arrow_right:, Enter | :arrow_up_small:, :arrow_down_small: :arrow_backward:, :arrow_forward:, :ok: |
 |Scroll Screen|Page Up/Down|:rewind: :fast_forward: |
-|Show (hidden) menu bar|Home|Info/Menu|Long :arrow_up_small:|
+|Show (hidden) menu bar|Home|Info/Menu|Long :arrow_up_small:|Long :leftwards_arrow_with_hook:
 |Exit Screen|Escape, BackTab|:back:Exit|
 | Toggle between Full Screen and Windowed Mode | Alt-Enter||
 | Volume Up|| Vol + |
