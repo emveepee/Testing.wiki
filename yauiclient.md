@@ -25,7 +25,9 @@ Most people probably don't need yauiclient and for Windows they might wish to tr
 
 Note UI clients don't need to be updated when the NextPVR version changes.
 
-1. Download [yaInstaller.exe](downloads/yaInstaller.exe) Because of Windows download "protection" from the browser you might need to unblock an executable file.  If extracting from a zip file is easier that is also available [zip](downloads/yaInstaller.zip)
+1. Download [yaInstaller.exe](downloads/yaInstaller.exe) Because of Windows download "protection" from the browser you might need to unblock an executable file.  If extracting from a zip file is easier that is also available [zip](downloads/yaInstaller2.zip)
+
+Older version available from the history.
 
 The sha56 checksum for the exe is 323470640e352c657a71a4dcde512b34a388784fe2176d2328a3ac2436990e3b
 
@@ -158,3 +160,9 @@ The base architecture comes from [JargonPlayer](https://github.com/jasonmray/Jar
 - nholsmann.cpp for json processing
 
 Thanks also to the testers from the NextPVR forum VCR58, artmetz, qam1600 and arlingtoner.
+
+History
+
+2024-01-27 yaInstall2.zip [zip](downloads/yaInstaller2.zip)
+
+2023-05-01 yaInstall.zip [zip](downloads/yaInstaller.zip)
