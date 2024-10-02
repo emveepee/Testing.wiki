@@ -163,6 +163,17 @@ Thanks also to the testers from the NextPVR forum VCR58, artmetz, qam1600 and ar
 
 History
 
-2024-01-27 yaInstall2.zip [zip](downloads/yaInstaller2.zip)
+2024-09-11
+
+- send a WOL packet on startup.
+- don't block sleep unless media is playing.
+- updated libraries, c++17
+- some keystroke changes.
+- updated libraries
+
+2024-01-27 yaInstall2.zip
+- custom mpv setting avaialable
+- auto detinterlace
+- bug fixes
 
 2023-05-01 yaInstall.zip [zip](downloads/yaInstaller.zip)
